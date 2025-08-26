@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger</title>
+    <link rel="shortcut icon" href="./assets/images/icon.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./assets/style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mea+Culpa&family=Poiret+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=TikTok+Sans:opsz,wght@12..36,300..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- ! Nav Bar -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-navbar ">
+            <div class="container">
+                <a class="navbar-brand text-light fs-1 fw-bold" href="#">BUR<span
+                        class="text-warning fs-1 fw-bold">GER</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav ">
+                        <li class="nav-item">
+                            <a class="nav-link active text-light " aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">About us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">Review</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- ! bannar -->
+    <section class="bannar py-5 text-center text-md-start">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6 py-1">
+                    <img class="burger-img img-fluid" src="./assets/images/burger-3.png">
+                </div>
+                <div class="col py-1">
+                    <h1 class="text-light fs-1 fw-bold font-oswald">HAPPY TUMMY WITH TASTY BURGERS.</h1>
+                    <hr class="hr-thick">
+                    <p class="text-light">Enjoy the tastiest and juiciest burgers in town! We use only the freshest
+                        ingredients combined
+                        with unique recipes for an unforgettable flavor. Whether you love classic burgers or adventurous
+                        new tastes, we have something to satisfy every craving.</p>
+                    <div class="row text-center g-5 my-2">
+                        <div class="col-12 col-md-3">
+                            <i class="fa-solid fa-utensils text-warning fs-1">
+                            </i>
+                            <p class="text-light fs-5">Delicious</p>
+                        </div>
+                        <div class="col-12 col-md-3">
+                            <i class="fa-solid fa-droplet text-warning fs-1">
+                            </i>
+                            <p class="text-light fs-5">Fresh</p>
+                        </div>
+                        <div class="col-12 col-md-3">
+                            <i class="fa-brands fa-envira text-warning fs-1">
+                            </i>
+                            <p class="text-light fs-5">Orgainc</p>
+                        </div>
+                    </div>
+                    <div class="py-1 text-center text-md-start">
+                        <button class="btn btn-warning btn-lg">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ! three cards -->
+    <section class="three-cards">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <div class="card text-white card-one h-100 ">
+                        <div class="row align-items-center">
+                            <div class="col-4">
+                                <img src="/assets/images/burger-1.png" class="img-fluid pt-md-5" alt="food">
+                            </div>
+                            <div class="col-8">
+                                <div class="card-body">
+                                    <h5 class="fw-bold">FOOD</h5>
+                                    <p class="text-xs">Fresh & Juicy Burgers Made for You.</p>
+                                    <a href="#" class="text-light fw-bold">Buy online</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card text-white card-two h-100">
+                        <div class="row g-0 align-items-center">
+                            <div class="col-4">
+                                <img src="assets/images/snack-1.png" class="img-fluid pt-3" alt="snack">
+                            </div>
+                            <div class="col-8">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold">SNACK</h5>
+                                    <p class="card-text text-xs">Crunchy, Flavorful, and Ready to Enjoy!</p>
+                                    <a href="#" class="text-light fw-bold">Buy online</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="card text-white card-three h-100">
+                        <div class="row align-items-center">
+                            <div class="col-4">
+                                <img src="assets/images/beverage-2.png" class="img-fluid pt-3" alt="beverages">
+                            </div>
+                            <div class="col-8">
+                                <div class="card-body">
+                                    <h5 class="card-title fw-bold ">BEVERAGE</h5>
+                                    <p class="card-text text-xs">Refreshing Drinks to Quench Thirst.</p>
+                                    <a href="#" class="text-light fw-bold">Buy online</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- ! two cards -->
+    <section>
+        <div class="container my-5">
+            <div class="row g-4 text-center">
+                <div class="col-12 col-md-6">
+                    <div class="card text-white card-left h-100 ">
+                        <div class="row align-items-center">
+                            <div class="col-12 col-md-8 order-2 order-md-1">
+                                <div class="card-body">
+                                    <h5 class="fw-bold fs-5 text-warning">Payday promo</h5>
+                                    <p class="fs-5 fw-bold">GET 10% DISCOUNT ON PAYDAY WEEK</p>
+                                    <p class="text-xs">Treat yourself to your favorite burger and save big.</p>
+                                    <a href="#" class="text-warning fw-bold">Order Now</a>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4 order-1 order-md-2">
+                                <img src="/assets/images/b1.webp" class="burger-img img-fluid pt-md-5" alt="food">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="card text-white card-right h-100">
+                        <div class="row g-0 align-items-center">
+                            <div class="col-12 col-md-8 order-2 order-md-1">
+                                <div class="card-body">
+                                    <h5 class="fw-bold fs-5 text-warning">Payday promo</h5>
+                                    <p class="fs-5 fw-bold">GET 10% OFF ON ALL BEVERAGES THIS PAYDAY WEEK!</p>
+                                    <p class="text-xs">Refresh yourself with our tasty drinks and save.</p>
+                                    <a href="#" class="text-warning fw-bold">Order Now</a>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4 order-1 order-md-2">
+                                <img src="assets/images/vcola.png" class="burger-img img-fluid pt-3" alt="snack">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ! about -->
+    <section class="bannar py-5 text-center text-md-start">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6 py-1">
+                    <img class="img-fluid" src="./assets/images/about.jpg">
+                </div>
+                <div class="col py-1">
+                    <h1 class="text-light fs-1 fw-bold font-oswald">FIND FOOD AND DRINKS, ALL-IN-ONE PLACE FOR YOUR BEST
+                        TASTE.</h1>
+                    <hr class="hr-thick">
+                    <p class="text-light">Discover delicious burgers, refreshing drinks, and snacks made fresh daily.
+                        Enjoy quality ingredients, great prices, and exceptional service — all with your health and
+                        safety in mind.</p>
+                    <div class="row text-center g-5 ">
+                        <div class="col-6 d-flex align-items-center justify-content-start">
+                            <i class="fa-solid fa-check text-warning fs-5">
+                            </i>
+                            <p class="text-light ms-2">Best Price</p>
+                        </div>
+                        <div class="col-6 d-flex align-items-center justify-content-star">
+                            <i class="fa-solid fa-check text-warning fs-5">
+                            </i>
+                            <p class="text-light ms-2">Best Service</p>
+                        </div>
+                    </div>
+                    <div class="row text-center g-5 ">
+                        <div class="col-6 d-flex align-items-center justify-content-start">
+                            <i class="fa-solid fa-check text-warning fs-5">
+                            </i>
+                            <p class="text-light ms-2">Fresh Ingredient</p>
+                        </div>
+                        <div class="col-6 d-flex align-items-center justify-content-start">
+                            <i class="fa-solid fa-check text-warning fs-5">
+                            </i>
+                            <p class="text-light ms-2">Health Protocol</p>
+                        </div>
+                    </div>
+                    <div class="py-1 text-center text-md-start my-5">
+                        <button class="btn btn-warning btn-lg">About us</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ! carousel -->
+    <section class="carousel-section py-5">
+        <div class="container my-5">
+            <div class="text-center mb-4">
+                <h1 class="text-light fs-1 fw-bold font-oswald">CUSTOMER REVIEW</h1>
+                <hr class="hr-thick">
+                <p class="text-light mb-5">We pride ourselves on delivering high-quality food and excellent service to
+                    all
+                    our customers. Your satisfaction is our top priority.</p>
+            </div>
+            <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                <div class="carousel-indicators ">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner ">
+                    <div class="carousel-item active ">
+                        <div class="row g-4 mb-5">
+                            <div class="col-md-4">
+                                <div class="card carousel-section-2 text-light h-100 shadow-lg rounded-4 p-3">
+                                    <div class="card-body">
+                                        <p class="card-text fst-italic">
+                                            "Absolutely loved the burger! The flavors were outstanding and the service
+                                            was
+                                            top-notch. Highly recommended!"
+                                        </p>
+                                        <div class="d-flex align-items-center mt-3">
+                                            <img src="/assets/images/me.jpg" class="rounded-circle me-3 w-25 h-25"
+                                                alt="customer">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold text-uppercase">Abdelrahman Mostafa</h6>
+                                                <small class="text-secondary">Developer</small>
+                                            </div>
+                                            <i class="fa-solid fa-quote-right text-warning ms-auto fs-2"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card carousel-section-2 text-light h-100 shadow-lg rounded-4 p-3">
+                                    <div class="card-body">
+                                        <p class="card-text fst-italic">
+                                            "Absolutely loved the burger! The flavors were outstanding and the service
+                                            was
+                                            top-notch. Highly recommended!"
+                                        </p>
+                                        <div class="d-flex align-items-center mt-3">
+                                            <img src="/assets/images/me1.jpeg" class="rounded-circle me-3 w-25 h-25"
+                                                alt="customer">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold text-uppercase">Abdelrahman Mostafa</h6>
+                                                <small class="text-secondary">Developer</small>
+                                            </div>
+                                            <i class="fa-solid fa-quote-right text-warning ms-auto fs-2"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card carousel-section-2 text-light h-100 shadow-lg rounded-4 p-3">
+                                    <div class="card-body">
+                                        <p class="card-text fst-italic">
+                                            "Absolutely loved the burger! The flavors were outstanding and the service
+                                            was
+                                            top-notch. Highly recommended!"
+                                        </p>
+                                        <div class="d-flex align-items-center mt-3">
+                                            <img src="/assets/images/me2.jpeg" class="rounded-circle me-3 w-25 h-25"
+                                                alt="customer">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold text-uppercase">Abdelrahman Mostafa</h6>
+                                                <small class="text-secondary">Developer</small>
+                                            </div>
+                                            <i class="fa-solid fa-quote-right text-warning ms-auto fs-2"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row g-4 mb-5">
+                            <div class="col-md-4">
+                                <div class="card carousel-section-2 text-light h-100 shadow-lg rounded-4 p-3">
+                                    <div class="card-body">
+                                        <p class="card-text fst-italic">
+                                            "Absolutely loved the burger! The flavors were outstanding and the
+                                            service was
+                                            top-notch. Highly recommended!"
+                                        </p>
+                                        <div class="d-flex align-items-center mt-3">
+                                            <img src="/assets/images/me3.jpeg" class="rounded-circle me-3 w-25 h-25"
+                                                alt="customer">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold text-uppercase">Abdelrahman Mostafa</h6>
+                                                <small class="text-secondary">Developer</small>
+                                            </div>
+                                            <i class="fa-solid fa-quote-right text-warning ms-auto fs-2"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card carousel-section-2 text-light h-100 shadow-lg rounded-4 p-3">
+                                    <div class="card-body">
+                                        <p class="card-text fst-italic">
+                                            "Absolutely loved the burger! The flavors were outstanding and the
+                                            service was
+                                            top-notch. Highly recommended!"
+                                        </p>
+                                        <div class="d-flex align-items-center mt-3">
+                                            <img src="/assets/images/me4.jpeg" class="rounded-circle me-3 w-25 h-25"
+                                                alt="customer">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold text-uppercase">Abdelrahman Mostafa</h6>
+                                                <small class="text-secondary">Developer</small>
+                                            </div>
+                                            <i class="fa-solid fa-quote-right text-warning ms-auto fs-2"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card carousel-section-2 text-light h-100 shadow-lg rounded-4 p-3">
+                                    <div class="card-body">
+                                        <p class="card-text fst-italic">
+                                            "Absolutely loved the burger! The flavors were outstanding and the
+                                            service was
+                                            top-notch. Highly recommended!"
+                                        </p>
+                                        <div class="d-flex align-items-center mt-3">
+                                            <img src="/assets/images/me5.jpeg" class="rounded-circle me-3 w-25 h-25"
+                                                alt="customer">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold text-uppercase">Abdelrahman Mostafa</h6>
+                                                <small class="text-secondary">Developer</small>
+                                            </div>
+                                            <i class="fa-solid fa-quote-right text-warning ms-auto fs-2"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row g-4 mb-5">
+                            <div class="col-md-4">
+                                <div class="card carousel-section-2 text-light h-100 shadow-lg rounded-4 p-3">
+                                    <div class="card-body">
+                                        <p class="card-text fst-italic">
+                                            "Absolutely loved the burger! The flavors were outstanding and the
+                                            service was
+                                            top-notch. Highly recommended!"
+                                        </p>
+                                        <div class="d-flex align-items-center mt-3">
+                                            <img src="/assets/images/review-2.jpg" class="rounded-circle me-3 w-25 h-25"
+                                                alt="customer">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold text-uppercase">Abdelrahman Mostafa</h6>
+                                                <small class="text-secondary">Developer</small>
+                                            </div>
+                                            <i class="fa-solid fa-quote-right text-warning ms-auto fs-2"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card carousel-section-2 text-light h-100 shadow-lg rounded-4 p-3">
+                                    <div class="card-body">
+                                        <p class="card-text fst-italic">
+                                            "Absolutely loved the burger! The flavors were outstanding and the
+                                            service was
+                                            top-notch. Highly recommended!"
+                                        </p>
+                                        <div class="d-flex align-items-center mt-3">
+                                            <img src="/assets/images/review-3.jpg" class="rounded-circle me-3 w-25 h-25"
+                                                alt="customer">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold text-uppercase">Abdelrahman Mostafa</h6>
+                                                <small class="text-secondary">Developer</small>
+                                            </div>
+                                            <i class="fa-solid fa-quote-right text-warning ms-auto fs-2"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card carousel-section-2 text-light h-100 shadow-lg rounded-4 p-3">
+                                    <div class="card-body">
+                                        <p class="card-text fst-italic">
+                                            "Absolutely loved the burger! The flavors were outstanding and the
+                                            service was
+                                            top-notch. Highly recommended!"
+                                        </p>
+                                        <div class="d-flex align-items-center mt-3">
+                                            <img src="/assets/images/review-4.jpg" class="rounded-circle me-3 w-25 h-25"
+                                                alt="customer">
+                                            <div>
+                                                <h6 class="mb-0 fw-bold text-uppercase">Abdelrahman Mostafa</h6>
+                                                <small class="text-secondary">Developer</small>
+                                            </div>
+                                            <i class="fa-solid fa-quote-right text-warning ms-auto fs-2"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+    </section>
+    <!-- ! updates -->
+    <section class="card-one py-5">
+        <div class="container my-5">
+            <div class="row g-4 text-start">
+                <div class="col-12 col-md-6">
+                    <h5 class="fw-bold">GET EXCLUSIVE UPDATE</h5>
+                    <p class="fw-light text-light">Subscribe now to receive the latest news, special offers, and exclusive <br>discounts straight to
+                        your inbox.</p>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control" placeholder="Email Adress"
+                            aria-label="Recipient’s username" aria-describedby="basic-addon2">
+                        <span class="input-group-text bg-dark text-light" id="basic-addon2">Subscribe</span>
+                    </div>
+                </div>
+    </section>
+</body>
+
+</html>

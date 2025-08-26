@@ -1,0 +1,101 @@
+.bg-navbar{
+background-color: var(--dark-light);
+}
+
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+
+body{
+    font-family: 'Poppins';
+    background-color: var(--dark);
+}
+
+.font-oswald {
+  font-family: 'Oswald', sans-serif;
+}
+
+.navbar-nav .nav-link:hover {
+  color: var(--secondary) !important;
+  transition: color 0.3s ease;
+}
+
+.bannar{
+    background-color: var(--black);
+}
+
+.hr-thick {
+  height: 5px;
+  background-color:var(--secondary);
+  opacity: 1;
+  border: none;
+}
+
+.burger-img {
+  animation: floatBurger 3s ease-in-out infinite;
+}
+
+.three-cards{
+  background-color: var(--black);
+}
+
+.card-one{
+  background-color: var(--secondary);
+}
+
+.card-two{
+  background-color: var(--red);
+}
+
+.card-three{
+  background-color: var(--green);
+}
+
+.text-xs {
+    font-size: 12px;
+    line-height: -0.1%;
+}
+
+.card-left{
+  background-color: var(--dark-light);
+}
+
+.card-right{
+  background-color: var(--dark-light);
+}
+
+
+.carousel-section{
+  background-color: var(--dark-light);
+}
+
+.carousel-section-2{
+  background-color: var(--black);
+}
+
+@keyframes floatBurger {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+:root {
+    --primary: #010a5e;
+    --primary-light: #010d78;
+    --secondary: #ffcc00;
+    --paragraph: #c0c0c0;
+    --white: #fff;
+    --black: #000;
+    --green: #007936;
+    --red: #cc3433;
+    --dark: #000;
+    --dark-light: #171717;
+}
+
+
+
