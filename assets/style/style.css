@@ -121,6 +121,15 @@ body.bg-dark-2 #review {
   color: white;
 }
 
+#menu{
+  background-color: var(--black);
+  color: white;
+}
+
+body.bg-dark-2 #menu {
+  background-color: var(--primary-light);
+  color: white;
+}
 
 .carousel-section-2{
   background-color: var(--black);
