@@ -28,7 +28,7 @@ butContainer.addEventListener("click", function (e) {
 
     const mealType = e.target.innerText.toLowerCase();
     if (mealType === "all") {
-      getMeal("pizza"); 
+      getMeal("pizza");
     } else {
       getMeal(mealType);
     }
@@ -63,7 +63,10 @@ function display(list) {
     menu += `
      <div class="col-md-3 mb-4">
         <div class="card text-white h-100 shadow-sm" id="card-left">
-          <img src="${list[i].image_url}" class="card-img-top w-100 h-100   " alt="">
+          <img src="${list[i].image_url}" 
+     class="card-img-top w-100" 
+     style="height: 200px; object-fit: cover;" 
+     alt="">
           <div class="card-body text-center">
             <h6 class="card-title fw-bold text-uppercase">
               ${list[i].title}
